@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/Studio-Jepret.html",
+      "destination": "/index.html"
+    }
+  ]
+}
